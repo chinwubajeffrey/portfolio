@@ -135,6 +135,7 @@ h1 span { display: inline-block; opacity: 0; transform: translateY(20px); animat
     background-position: center top -10vh;
     background-image: url('./IMG_5579.JPG'); 
     filter: grayscale(100%) brightness(70%); 
+    background-repeat: none;
     z-index: 0;
 }
 
@@ -449,6 +450,12 @@ h1 span { display: inline-block; opacity: 0; transform: translateY(20px); animat
     .projects .section-title {
         font-size: 2.5rem;
     }
+    .background-image{
+        background-repeat: no-repeat;
+    }
+    .social-icons{
+        margin-bottom: 8rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -481,8 +488,10 @@ h1 span { display: inline-block; opacity: 0; transform: translateY(20px); animat
     .main-content {
         grid-column: 1 / 2;
         padding-left: 20px;
+        display: flex;
+        flex-direction: column;
         text-align: center;
-        align-items: flex-start;
+        /* align-items: flex-start; */
         padding-top: 100px;
         height: 100px;
     }
@@ -647,6 +656,10 @@ h1 span { display: inline-block; opacity: 0; transform: translateY(20px); animat
     }
     .skills-grid {
         grid-template-columns: repeat(2, minmax(140px, 1fr));
+    }
+    .background-image{
+        overflow: hidden;
+        background-repeat: none;
     }
 }
 
@@ -875,6 +888,12 @@ textarea{
     z-index: 2;
     transition: background-color 0.3s ease;
 }
+.socialsy{
+    display: flex;
+    margin-left: 6rem;
+    /* flex-basis: 30%; */
+    justify-content: space-around;
+}
 
 .submit-btn:hover{
             background: #FFFFFF;
@@ -884,10 +903,33 @@ textarea{
 @media (max-width: 786px) {
     form{
         width: 100%;
+        height: 100%;
+        gap: 1rem;
     }
     .contact{
         margin: 2rem 2rem;
         padding-left: 0px;
+    }
+    .duo{
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .input{
+        margin: 4rem 0;
+    }
+    textarea{
+        height: 10rem;
+    }
+    .socialsy{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        width: 100vw;
+        margin-left: 0;
+    }
+    .nav-links{
+        display: none;
     }
 }
 footer{
@@ -900,13 +942,8 @@ footer{
     border-top: 1px solid #333;
 }
 
-.socials{
-    display: flex;
-    margin-left: 6rem;
-    /* flex-basis: 30%; */
-    justify-content: space-around;
-}
-.socials a{
+
+.socialsy a{
     padding-right: 1rem;
 }
 
