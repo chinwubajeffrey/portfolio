@@ -18,6 +18,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
     <link rel="shortcut icon" href="./Artboard 1-100.jpg" type="image/x-icon">
+
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function(){
+        emailjs.init({
+        publicKey: "xmJJb14ZIZRNDXQ8_",
+        });
+        })();
+    </script>
 </head>
 <body>
     <div class="container">
@@ -210,36 +221,37 @@
 <section class="contact" id="form">
     <h1>Got an Interesting Idea, Let's Talk</h1>
     <div class="form" >
-       <form action="https://formspree.io/f/xrbajqbb" method="post">
+       <form onsubmit="sendMail(event)">
         
         <label for="Subject">
-            <input type="text" placeholder="Subject" required>
+            <input type="text" id="subject" name="subject" placeholder="Subject" required>
         </label>
 
         <div class="duo">
         <label for="name">
-            <input type="text" placeholder="Firstname" required>
+            <input type="text" id="firstname" name="firstname" placeholder="Firstname" required>
         </label>
         <label for="lastname">
-            <input type="text" placeholder="Lastname" required>
+            <input type="text" id="lastname" name="lastname" placeholder="Lastname" required>
         </label>
         </div>
 
         <div class="duo">
         <label for="Phone Numeber">
-            <input type="number" placeholder="Phone Number" required>
+            <input type="number" id="phone" name="phone" placeholder="Phone Number" required>
         </label>
         <label for="email">
-            <input type="email" placeholder="email" required>
+            <input type="email" id="email" name="email" placeholder="email" required>
         </label>
         </div>
 
         <label for="comment">
-            <textarea name="comment" id="comment" placeholder="Comments..." required></textarea>
+            <textarea name="comment" name="message" id="message" placeholder="Comments..." required></textarea>
         </label>
 
         <button type="submit" class="submit-btn"> Submit</button>
        </form>
+       <p id="statusMessage" style="color: rgb(0, 201, 0); display: none;"></p>
     </div>
 </section>
 

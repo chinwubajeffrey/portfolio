@@ -93,3 +93,47 @@ document.querySelectorAll('.service-card').forEach(card => {
       }
     });
   });
+
+
+
+
+//   <form id="contactForm">
+//   <input type="text" name="name" placeholder="Your Name" required>
+//   <input type="email" name="email" placeholder="Your Email" required>
+//   <textarea name="message" placeholder="Your Message" required></textarea>
+//   <button type="submit">Send</button>
+// </form>
+
+
+
+function sendMail(e) {
+  e.preventDefault();
+  let params = {
+    subject: document.getElementById("subject").value,
+    firstname: document.getElementById("firstname").value,
+    lastname: document.getElementById("lastname").value,
+    phone: document.getElementById("phone").value,
+    email: document.getElementById("email").value,
+    message: document.getElementById("message").value,
+  }
+
+  emailjs.send("service_3ozcbax","template_jr9flcb",params).then(
+    () => {
+      statusMessage.style.display = "block";
+      statusMessage.style.color = "green";
+      statusMessage.textContent = "✅ Your mail was submitted successfully!";
+      document.getElementById("contactForm").reset(); // clear form
+    },
+    () => {
+      statusMessage.style.display = "block";
+      statusMessage.style.color = "red";
+      statusMessage.textContent = "❌ Oops! Something went wrong. Please try again.";
+    }
+  )
+  console.log(params);
+  
+}
+
+
+
+
