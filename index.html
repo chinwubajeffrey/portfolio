@@ -1,300 +1,411 @@
-<!DOCTYPE html>
-<html lang= "en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chinwuba Nwafor - Portfolio</title>
-    <link rel="stylesheet" href="./styles.css">
-      <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-  />
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Agu+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">  
-   
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agu+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
 
-    <link rel="shortcut icon" href="./Artboard 1-100.jpg" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
 
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
+    <link rel="shortcut icon" href="./Artboard 1-100.jpg" type="image/x-icon" />
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
     <script type="text/javascript">
-        (function(){
+      (function () {
         emailjs.init({
-        publicKey: "xmJJb14ZIZRNDXQ8_",
+          publicKey: "xmJJb14ZIZRNDXQ8_",
         });
-        })();
+      })();
     </script>
-</head>
-<body>
+  </head>
+  <body>
     <div class="container">
-        <header class="header">
-            <nav class="navbar">
-                <div class="logo">VELTO</div>
-                <div class="nav-links">
-                    <a href="#home" class="nav-link">Home</a>
-                    <a href="#services" class="nav-link">Services</a>
-                    <a href="#projects" class="nav-link">Projects</a>
-                    <a href="#skills" class="nav-link">Skills</a>
-                    <!-- <a href="#testimonials" class="nav-link">Testimonials</a> -->
-                </div>
-                <div class="hamburg-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </nav>
-        </header>
+      <header class="header">
+        <nav class="navbar">
+          <div class="logo">VELTO</div>
+          <div class="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <!-- <a href="#testimonials" class="nav-link">Testimonials</a> -->
+          </div>
+          <div class="hamburg-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </header>
 
-        <main class="main-content" id="home">
-            <div class="hero-text">
-                <h1 data-aos="zoom-in" data-aos-delay="300" id="animated-text">Hi, I'm <br>Chinwuba Nwafor</h1>
-                <br><p data-aos="zoom-in" data-aos-delay="300">Software engineer, UI/UX, Frontend Developer, BlockChain Developer.</p>
-                <a href="#form"><button class="cta-button"
-                data-aos="zoom-in" data-aos-delay="300">Hire me</button></a>
-            </div>
-            <div class="background-image">
-              
-            </div>
-        </main>
+      <main class="main-content" id="home">
+        <div class="hero-text overflow-hidden">
+          <h1 class="animate-line" style="--delay: 0.3s">Hello, I'm</h1>
+          <h1 class="animate-line" style="--delay: 0.44s">Chinwuba Nwafor</h1>
+          <h1 class="animate-line" style="--delay: 0.58s"></h1>
+          <br />
+          <p data-aos="zoom-in" data-aos-delay="300">
+            Full‑stack developer specializing in modern web interfaces, UI/UX
+            design, and Software Engineering.
+          </p>
+          <a href="#form"
+            ><button
+              class="cta-button"
+              id="hi-btn"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            >
+              Hire me
+            </button></a
+          >
+          <a
+            href="./Nwafor_Chinwuba_Resume.pdf"
+            download="Nwafor_Chinwuba_Resume.pdf"
+            type="file"
+            ><button class="cta-button" data-aos="zoom-in" data-aos-delay="300">
+              Download CV
+            </button></a
+          >
+        </div>
+        <div class="background-image"></div>
+      </main>
 
-        <aside class="sidebar">
-            
-            <div class="social-icons">
-                <a href="https://x.com/chin_wuba?t=eK6HtQLilXqOxcc5Q4yLEg&s=09"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.linkedin.com/in/chinwuba-nwafor-2a75b636b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.instagram.com/chin_wubar?igsh=YzljYTk1ODg3Zg=="><i class="fab fa-instagram"></i></a>
-            </div>
-        </aside>
-
+      <aside class="sidebar">
+        <div class="social-icons">
+          <a href="https://x.com/chin_wuba?t=eK6HtQLilXqOxcc5Q4yLEg&s=09"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/chinwuba-nwafor-2a75b636b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://www.instagram.com/chin_wubar?igsh=YzljYTk1ODg3Zg=="
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </aside>
     </div>
 
-<section class="intro"
->
-        <div class="fade-in"
-        data-aos="slide-up">
-            <h2 class="intro-text">
-                I'm a versatile <span class="highlight">designer who partners with founders to turn ideas into real products.</span> I focus on clear interfaces, sharp decisions, and fast execution.
-            </h2>
-            <p class="subtext">
-                Bringing your vision to life quickly and efficiently—whether it's branding, web, or interactive—I'm all about delivering smooth and effective solutions from start to finish.
-            </p>
-            <a href="#work" class="cta-button">See my Work</a>
-        </div>
+    <section class="intro">
+      <div class="fade-in" data-aos="slide-up">
+        <h2 class="intro-text">
+          I'm a versatile
+          <span class="highlight"
+            >designer who partners with founders to turn ideas into real
+            products.</span
+          >
+          I focus on clear interfaces, sharp decisions, and fast execution.
+        </h2>
+        <p class="subtext">
+          Bringing your vision to life quickly and efficiently—whether it's
+          branding, web, or interactive—I'm all about delivering smooth and
+          effective solutions from start to finish.
+        </p>
+        <a href="#work" class="cta-button">See my Work</a>
+      </div>
     </section>
 
     <section class="services" id="services">
-        <div class="section-header fade-in"
-        data-aos="slide-up">
-
-            <div class="section-number">01</div>
-            <h2 class="section-title">My services</h2>
+      <div class="section-header fade-in" data-aos="slide-up">
+        <div class="section-number">01</div>
+        <h2 class="section-title">My services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-item" data-aos="fade-up">
+          <div class="service-item-number">01</div>
+          <h3>Responsive Website Development</h3>
         </div>
-        <div class="services-grid">
-            <div class="service-item" data-aos="fade-up">
-                <div class="service-item-number">01</div>
-                <h3>Responsive Website Development</h3>
-            </div>
-            <div class="service-item" data-aos="fade-up" data-aos-delay="50">
-                <div class="service-item-number">02</div>
-                <h3>Brand Strategy</h3>
-            </div>
-            <div class="service-item fade-in" data-aos="fade-up" data-aos-delay="100">
-                <div class="service-item-number">03</div>
-                <h3>Visual Identity</h3>
-            </div>
-            <div class="service-item fade-in" data-aos="fade-up" data-aos-delay="150">
-                <div class="service-item-number">04</div>
-                <h3>Landing Pages and Company Websites</h3>
-            </div>
-            <div class="service-item fade-in" data-aos="fade-up" data-aos-delay="200">
-                <div class="service-item-number">05</div>
-                <h3>Block Chain Development</h3>
-            </div>
+        <div class="service-item" data-aos="fade-up" data-aos-delay="50">
+          <div class="service-item-number">02</div>
+          <h3>Brand Strategy</h3>
         </div>
+        <div
+          class="service-item fade-in"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="service-item-number">03</div>
+          <h3>Visual Identity</h3>
+        </div>
+        <div
+          class="service-item fade-in"
+          data-aos="fade-up"
+          data-aos-delay="150"
+        >
+          <div class="service-item-number">04</div>
+          <h3>Landing Pages and Company Websites</h3>
+        </div>
+        <div
+          class="service-item fade-in"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="service-item-number">05</div>
+          <h3>Block Chain Development</h3>
+        </div>
+      </div>
     </section>
 
-<!-- New Projects Section -->
-<section class="projects" id="work">
-    <div class="section-header fade-in">
+    <!-- New Projects Section -->
+    <section class="projects" id="work">
+      <div class="section-header fade-in">
         <div class="section-number">02</div>
         <h2 class="section-title" data-aos="fade-in">Projects</h2>
-    </div>
-    <div class="subtext-container">
-
-    <p class="subtext fade-in">
-        A selection of my featured works—websites, apps, and creative projects that focus on clean design, usability, and fast execution.
-    </p>
-    </div>
-    <div class="projects-grid">
+      </div>
+      <div class="subtext-container">
+        <p class="subtext fade-in">
+          A selection of my featured works—websites, apps, and creative projects
+          that focus on clean design, usability, and fast execution.
+        </p>
+      </div>
+      <div class="projects-grid">
         <!-- Example Project Card 1 -->
-        <div class="project-card fade-in" data-aos="fade-up" data-aos-delay="50">
-            <div class="project-image">
-                <img src="./Farosmain.png" loading="lazy" alt="Project 1">
-                <div class="overlay">
-                    <h3>Faros Global Church</h3>
-                    <p>Modern and responsive website for Faros Global Church</p>
-                    <a href="https://chinwubajeffrey.github.io/Faros/index.html" target="_blank" class="view-link">View Case Study →</a>
-                </div>
+        <div
+          class="project-card fade-in"
+          data-aos="fade-up"
+          data-aos-delay="50"
+        >
+          <div class="project-image">
+            <img src="./Farosmain.png" loading="lazy" alt="Project 1" />
+            <div class="overlay">
+              <h3>Faros Global Church</h3>
+              <p>Modern and responsive website for Faros Global Church</p>
+              <a
+                href="https://chinwubajeffrey.github.io/Faros/index.html"
+                target="_blank"
+                class="view-link"
+                >View Case Study →</a
+              >
             </div>
-        </div>
-                 <!-- Example Project Card 2 -->
-        <div class="project-card fade-in" data-aos="fade-up" data-aos-delay="150">
-            <div class="project-image">
-                <img src="./safekan (2).png" loading="lazy" alt="Project 2">
-                <div class="overlay">
-                    <h3>Safekan</h3>
-                    <p>Responsive website for a branding agency</p>
-                    <a href="https://chinwubajeffrey.github.io/safekan/#" target="_blank" class="view-link">View Case Study →</a>
-                </div>
-            </div>
+          </div>
         </div>
         <!-- Example Project Card 2 -->
-        <div class="project-card fade-in" data-aos="fade-up" data-aos-delay="250">
-            <div class="project-image">
-                <img src="./lux.png" loading="lazy" alt="Project 2">
-                <div class="overlay">
-                    <h3> Luxestyle</h3>
-                    <p>E-commerce store for Luxestyle</p>
-                    <a href="https://chinwubajeffrey.github.io/luxestyle/" target="_blank" class="view-link">View Case Study →</a>
-                </div>
+        <div
+          class="project-card fade-in"
+          data-aos="fade-up"
+          data-aos-delay="150"
+        >
+          <div class="project-image">
+            <img src="./safekan (2).png" loading="lazy" alt="Project 2" />
+            <div class="overlay">
+              <h3>Safekan</h3>
+              <p>Responsive website for a branding agency</p>
+              <a
+                href="https://chinwubajeffrey.github.io/safekan/#"
+                target="_blank"
+                class="view-link"
+                >View Case Study →</a
+              >
             </div>
+          </div>
+        </div>
+        <!-- Example Project Card 2 -->
+        <div
+          class="project-card fade-in"
+          data-aos="fade-up"
+          data-aos-delay="250"
+        >
+          <div class="project-image">
+            <img src="./lux.png" loading="lazy" alt="Project 2" />
+            <div class="overlay">
+              <h3>Luxestyle</h3>
+              <p>E-commerce store for Luxestyle</p>
+              <a
+                href="https://chinwubajeffrey.github.io/luxestyle/"
+                target="_blank"
+                class="view-link"
+                >View Case Study →</a
+              >
+            </div>
+          </div>
         </div>
         <!-- Add more cards as needed -->
+      </div>
+    </section>
 
-        
-        
-         
-    </div>
-</section>
-
-<section class="skills" id="skills">
-    <h2 class="section-title">My Programming Languages and Tools</h2>
-    <div class="skills-grid">
+    <section class="skills" id="skills">
+      <h2 class="section-title">My Programming Languages and Tools</h2>
+      <div class="skills-grid">
         <div class="skill-card" data-aos="fade-up">
-            <i class="devicon-html5-plain"></i>
-            <span class="skill-name">HTML</span>
+          <i class="devicon-html5-plain"></i>
+          <span class="skill-name">HTML</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="50">
-            <i class="devicon-css3-plain"></i>
-            <span class="skill-name">CSS</span>
+          <i class="devicon-css3-plain"></i>
+          <span class="skill-name">CSS</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
-            <i class="devicon-javascript-plain"></i>
-            <span class="skill-name">JavaScript</span>
+          <i class="devicon-javascript-plain"></i>
+          <span class="skill-name">JavaScript</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
-            <i class="devicon-tailwindcss-plain"></i>
-            <span class="skill-name">Tailwind</span>
+          <i class="devicon-tailwindcss-plain"></i>
+          <span class="skill-name">Tailwind</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
-            <i class="devicon-react-original"></i>
-            <span class="skill-name">React</span>
+          <i class="devicon-react-original"></i>
+          <span class="skill-name">React</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
-            <i class="devicon-figma-plain"></i>
-            <span class="skill-name">Figma</span>
+          <i class="devicon-figma-plain"></i>
+          <span class="skill-name">Figma</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
-            <i class="devicon-nextjs-original"></i>
-            <span class="skill-name">Next.js</span>
+          <i class="devicon-nextjs-original"></i>
+          <span class="skill-name">Next.js</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
-            <i class="devicon-typescript-plain"></i>
-            <span class="skill-name">TypeScript</span>
+          <i class="devicon-typescript-plain"></i>
+          <span class="skill-name">TypeScript</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
-            <i class="devicon-illustrator-plain"></i>
-            <span class="skill-name">Adobe Illustrator</span>
+          <i class="devicon-illustrator-plain"></i>
+          <span class="skill-name">Adobe Illustrator</span>
         </div>
         <div class="skill-card" data-aos="fade-up" data-aos-delay="450">
-            <i class="devicon-python-plain"></i>
-            <span class="skill-name">Python</span>
+          <i class="devicon-python-plain"></i>
+          <span class="skill-name">Python</span>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="contact" id="form">
-    <h1>Got an Interesting Idea, Let's Talk</h1>
-    <div class="form" >
-       <form onsubmit="sendMail(event)" id="contactForm">
-        
-        <label for="Subject">
-            <input type="text" id="subject" name="subject" placeholder="Subject" required>
-        </label>
+    <section class="contact" id="form">
+      <h1>Got an Interesting Idea, Let's Talk</h1>
+      <div class="form">
+        <form onsubmit="sendMail(event)" id="contactForm">
+          <label for="Subject">
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="Subject"
+              required
+            />
+          </label>
 
-        <div class="duo">
-        <label for="name">
-            <input type="text" id="firstname" name="firstname" placeholder="Firstname" required>
-        </label>
-        <label for="lastname">
-            <input type="text" id="lastname" name="lastname" placeholder="Lastname" required>
-        </label>
+          <div class="duo">
+            <label for="name">
+              <input
+                type="text"
+                id="firstname"
+                name="firstname"
+                placeholder="Firstname"
+                required
+              />
+            </label>
+            <label for="lastname">
+              <input
+                type="text"
+                id="lastname"
+                name="lastname"
+                placeholder="Lastname"
+                required
+              />
+            </label>
+          </div>
+
+          <div class="duo">
+            <label for="Phone Numeber">
+              <input
+                type="number"
+                id="phone"
+                name="phone"
+                placeholder="Phone Number"
+                required
+              />
+            </label>
+            <label for="email">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="email"
+                required
+              />
+            </label>
+          </div>
+
+          <label for="comment">
+            <textarea
+              name="comment"
+              name="message"
+              id="message"
+              placeholder="Comments..."
+              required
+            ></textarea>
+          </label>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+        <p id="statusMessage" style="color: rgb(0, 201, 0); display: none"></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-nav">
+        <div class="socialsy">
+          <a href="https://x.com/chin_wuba?t=eK6HtQLilXqOxcc5Q4yLEg&s=09"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/chinwuba-nwafor-2a75b636b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="https://www.instagram.com/chin_wubar?igsh=YzljYTk1ODg3Zg=="
+            ><i class="fab fa-instagram"></i
+          ></a>
         </div>
-
-        <div class="duo">
-        <label for="Phone Numeber">
-            <input type="number" id="phone" name="phone" placeholder="Phone Number" required>
-        </label>
-        <label for="email">
-            <input type="email" id="email" name="email" placeholder="email" required>
-        </label>
+        <div class="nav-links" style="margin-right: 4rem">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <!-- <a href="#testimonials" class="nav-link">Testimonials</a> -->
         </div>
+      </div>
+      <br />
+      &copy; 2025 Nwafor Chinwuba. All rights reserved.
+    </footer>
 
-        <label for="comment">
-            <textarea name="comment" name="message" id="message" placeholder="Comments..." required></textarea>
-        </label>
-
-        <button type="submit" class="submit-btn"> Submit</button>
-       </form>
-       <p id="statusMessage" style="color: rgb(0, 201, 0); display: none;"></p>
-    </div>
-</section>
-
-<footer>
-    <div class="foot-nav">
-            <div class="socialsy">
-                <a href="https://x.com/chin_wuba?t=eK6HtQLilXqOxcc5Q4yLEg&s=09"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.linkedin.com/in/chinwuba-nwafor-2a75b636b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.instagram.com/chin_wubar?igsh=YzljYTk1ODg3Zg=="><i class="fab fa-instagram"></i></a>
-    </div>
-     <div class="nav-links" style="margin-right: 4rem;">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <!-- <a href="#testimonials" class="nav-link">Testimonials</a> -->
-    </div>
-    </div><br>
-  &copy; 2025 Nwafor Chinwuba. All rights reserved.
-</footer>
-
-
-
-
-<script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <!-- Lenis for smooth scrolling -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@latest/dist/lenis.min.js"></script>
+    <!-- Motion (Framer Motion) for animations -->
+    <script src="https://unpkg.com/framer-motion/dist/framer-motion.umd.js"></script>
     <script>
-  AOS.init();
-</script>
-
-  <script>
-    AOS.init({
-      // global defaults (you can leave this empty)
-      duration: 600,          // animation duration in ms
-      once: false,            // animate every time you scroll up/down
-      offset: 120,            // global offset (px) from the original trigger point
-      mirror: false,          // animate out while scrolling past
-      anchorPlacement: 'top-bottom', // when the animation should trigger
-      // disable: 'mobile',    // uncomment to disable on mobile
-    });
-  </script>
-</body>
+      // Initialize Lenis
+      const lenis = new Lenis({
+        smooth: true,
+        lerp: 0.1,
+      });
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    </script>
+  </body>
 </html>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 <script src="script.js"></script>
-
