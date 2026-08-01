@@ -8,10 +8,6 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
-import { injectSpeedInsights } from "@vercel/speed-insights";
-
-injectSpeedInsights();
-
 // Mobile menu toggle functionality
 const hamburgIcon = document.querySelector(".hamburg-icon");
 const navLinks = document.querySelector(".nav-links");
@@ -124,7 +120,7 @@ function sendMail(e) {
       statusMessage.style.color = "red";
       statusMessage.textContent =
         "❌ Oops! Something went wrong. Please try again.";
-    }
+    },
   );
   console.log(params);
 }

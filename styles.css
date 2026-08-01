@@ -113,6 +113,13 @@ h1 span {
   margin-top: 20px;
 }
 
+.hero-btn {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 3rem;
+}
+
 .cta-button {
   background-color: transparent;
   border: 1px solid white;
@@ -120,6 +127,7 @@ h1 span {
   font-family: "Agu Display", serif;
   padding: 10px 20px;
   font-size: 1em;
+
   cursor: pointer;
   border-radius: 0;
   margin-top: 4rem;
@@ -354,28 +362,43 @@ h1 span {
   gap: 2rem;
 }
 
+/* Creative Project Card */
 .project-card {
   position: relative;
   overflow: hidden;
   border-radius: 1.5rem;
-  box-shadow: 0 4px 6px #0b0d12;
-  transition: transform 0.3s ease;
-  height: 20rem;
+  background: #151720;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: calc(var(--i) * 0.15s);
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 .project-card:hover {
-  transform: scale(1.05);
+  transform: scale(1.07) rotate(1deg);
 }
 
 .project-image img {
   width: 100%;
-  height: auto;
-  display: block;
-  transition: transform 0.3s ease;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .project-card:hover .project-image img {
-  transform: scale(1.1);
+  transform: scale(1.15) rotate(2deg);
 }
 
 .overlay {
@@ -401,14 +424,15 @@ h1 span {
 }
 
 .overlay h3 {
-  font-size: 1.5rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: #ff3b30;
 }
 
 .overlay p {
   font-size: 1rem;
-  color: #9ca3af;
+  color: #e0e0e0;
   margin-bottom: 1rem;
 }
 
@@ -622,7 +646,7 @@ h1 span {
 .skill-card {
   background: #0f1117;
   border-radius: 1.25rem; /* ≈ 2xl */
-  padding: 2rem 1.5rem;
+  padding: 2rem 0.1rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -715,6 +739,16 @@ h1 span {
     height: 100%;
     width: 100%;
     background-position: center;
+  }
+
+  .hero-btn {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 4rem;
+  }
+
+  .cta-button {
+    margin-top: 0;
   }
 
   .background-image img {
