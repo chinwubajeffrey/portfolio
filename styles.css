@@ -117,7 +117,7 @@ h1 span {
   display: flex;
   width: 100%;
   align-items: center;
-  gap: 3rem;
+  gap: 1rem;
 }
 
 .cta-button {
