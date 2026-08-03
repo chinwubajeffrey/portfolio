@@ -104,7 +104,7 @@ h1 span {
 }
 
 .hero-text p {
-  font-size: 1.4em;
+  font-size: 1.2rem;
   color: #fff;
   line-height: 1;
   margin: 0;
@@ -126,11 +126,10 @@ h1 span {
   color: #fff;
   font-family: "Agu Display", serif;
   padding: 10px 20px;
-  font-size: 1em;
-
+  font-size: 1rem;
   cursor: pointer;
   border-radius: 0;
-  margin-top: 4rem;
+  margin-top: 2rem;
   position: relative;
   z-index: 2;
   transition: background-color 0.3s ease;
@@ -244,17 +243,17 @@ h1 span {
   max-width: 600px;
 }
 
-.cta-button {
+.cta-button2 {
   display: inline-block;
   margin-top: 3rem;
-  padding: 1rem 2rem;
+  padding: 10px 20px;
   border: 1px solid #ffffff;
   color: #ffffff;
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
-.cta-button:hover {
+.cta-button2:hover {
   background: #ffffff;
   color: #0b0d12;
 }
